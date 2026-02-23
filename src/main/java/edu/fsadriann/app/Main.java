@@ -47,7 +47,7 @@ public class Main {
                 case 4: punto4(); break;
                 case 5: punto5(); break;
                 case 6: punto6(); break;
-                case 0: salir = true; System.out.println("¡Hasta luego!"); break;
+                case 0: salir = true; System.out.println("gracias por usar"); break;
                 default: System.out.println("Opción inválida. Seleccione entre 0 y 6.");
             }
         }
@@ -58,7 +58,7 @@ public class Main {
     // ── punto 1: Conjuntos ──────────────────────────────────────────────────
 
     static void punto1() {
-        System.out.println("\n--- PUNTO 1: Conjuntos ---");
+        System.out.println("\n--- punto 1: Conjuntos ---");
         System.out.println("1. Ingresar elementos manualmente");
         System.out.println("2. Cargar desde archivos");
         System.out.print("Seleccione: ");
@@ -90,7 +90,7 @@ public class Main {
     // ── punto 2: Estadística ────────────────────────────────────────────────
 
     static void punto2() {
-        System.out.println("\n--- PUNTO 2: Estadística ---");
+        System.out.println("\n--- punto 2: Estadística ---");
         System.out.println("1. Ingresar números manualmente");
         System.out.println("2. Cargar desde archivo");
         System.out.print("Seleccione: ");
@@ -132,7 +132,7 @@ public class Main {
     // ── punto 3: Decimal y Octal ────────────────────────────────────────────
 
     static void punto3() {
-        System.out.println("\n--- PUNTO 3: Decimal ↔ Octal ---");
+        System.out.println("\n--- punto 3: Decimal y Octal ---");
         System.out.println("1. Decimal → Octal");
         System.out.println("2. Octal   → Decimal");
         System.out.print("Seleccione: ");
@@ -165,9 +165,9 @@ public class Main {
     // ── punto 4: Binario y Hexadecimal ─────────────────────────────────────
 
     static void punto4() {
-        System.out.println("\n--- PUNTO 4: Binario y Hexadecimal ---");
-        System.out.println("1. Binario     → Hexadecimal");
-        System.out.println("2. Hexadecimal → Binario");
+        System.out.println("\n--- punto 4: Binario y Hexadecimal ---");
+        System.out.println("1. Binario a Hexadecimal");
+        System.out.println("2. Hexadecimal a Binario");
         System.out.print("Seleccione: ");
         int op = leerInt();
 
@@ -197,7 +197,7 @@ public class Main {
     // ── punto 5: Calculadora de números largos ──────────────────────────────
 
     static void punto5() {
-        System.out.println("\n--- PUNTO 5: Calculadora de Números Largos ---");
+        System.out.println("\n--- punto 5: Calculadora de Números Largos ---");
         System.out.println("1. Suma");
         System.out.println("2. División");
         System.out.print("Seleccione: ");
